@@ -933,7 +933,7 @@ class ImagineBoard_Preview( QtWidgets.QWidget ):
         self.preview_color_name = QColor( "#bfbfbf" )
         self.preview_format = None
         self.preview_image_format = None
-        self.preview_text = None
+        self.preview_text = list()
         self.preview_dpr = None
         self.preview_width = 0
         self.preview_height = 0
